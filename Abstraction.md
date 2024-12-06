@@ -1,1 +1,1 @@
-#A
+#Abstraction focuses on hiding the implementation details while exposing only the necessary functionality of an object. It simplifies complex systems by modeling classes appropriate to the problem domain.
