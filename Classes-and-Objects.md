@@ -1,0 +1,28 @@
+# Classes and Objects
+
+## Definition
+A class is a blueprint for objects, and objects are instances of a class.
+
+### Example (C++)
+```cpp
+#include <iostream>
+using namespace std;
+
+class Car {
+public:
+    string brand;
+    int year;
+
+    void displayInfo() {
+        cout << "Brand: " << brand << ", Year: " << year << endl;
+    }
+};
+
+int main() {
+    Car car1;
+    car1.brand = "Toyota";
+    car1.year = 2020;
+    car1.displayInfo();
+
+    return 0;
+}
