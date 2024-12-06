@@ -1,4 +1,4 @@
-Welcome to the 2143-OOP-Bista wiki!
+#Welcome to the 2143-OOP-Bista wiki!
 # Object-Oriented Programming Primer
 This wiki contains definitions and examples of OPP concepts.
 
