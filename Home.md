@@ -14,7 +14,6 @@ Welcome to the 2143-OOP-Bista wiki!
 - [Static Blocks (Static Initializers)](./Static-Blocks)
 
 ### Core Principles
-- [Abstract Classes and Interfaces](./Abstract-Classes-and-Interfaces)
 - [Abstraction](./Abstraction)
 - [Encapsulation](./Encapsulation)
 - [Inheritance](./Inheritance)
